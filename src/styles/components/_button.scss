@@ -1,0 +1,36 @@
+@use "../helpers" as *;
+
+.button {
+    @include flex(center, center);
+
+    border: var(--border);
+    border-radius: var(--border-radius-100);
+    padding: rem(10);
+    background-color: transparent;
+
+    @include hover {
+        scale: 1.1;
+    }
+
+    &.is-red {
+        color: var(--color-red);
+        border: var(--border-red);
+        box-shadow: var(--box-shadow-red);
+    }
+
+    &.is-green {
+        color: var(--color-green);
+        border: var(--border-green);
+        box-shadow: var(--box-shadow-green);
+    }
+
+    &.is-grey {
+        color: var(--color-grey);
+        border: var(--border-grey);
+        box-shadow: var(--box-shadow-grey);
+    }
+
+    & > svg {
+        pointer-events: none;
+    }
+}

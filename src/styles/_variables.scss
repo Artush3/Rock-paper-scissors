@@ -1,0 +1,43 @@
+@use "./helpers" as *;
+
+:root {
+    --color-light: #ffffff;
+    --color-light-alt: #f4f4f4;
+    --color-dark: #333333;
+    --color-dark-alt: #0000001a;
+    --color-orange: #e74c3c;
+    --color-green: #4dcc7d;
+    --color-red: #fc121b;
+    --color-grey: #464647;
+
+    --box-shadow: #{0 rem(10) rem(25) var(--color-dark-alt)};
+    --box-shadow-green: #{0 0 rem(10) var(--color-green)};
+    --box-shadow-red: #{0 0 rem(10) var(--color-red)};
+    --box-shadow-grey: #{0 0 rem(10) var(--color-grey)};
+
+    --border: #{rem(2) solid var(--color-dark)};
+    --border-green: #{rem(2) solid var(--color-green)};
+    --border-red: #{rem(2) solid var(--color-red)};
+    --border-grey: #{rem(2) solid var(--color-grey)};
+
+    --font-family: 'Inter', sans-serif;
+
+    --font-size-h1: #{rem(30)};
+    --font-size-h2: #{rem(25)};
+    --font-size-text: #{rem(14)};
+
+    --line-height-normal: 1.5;
+
+    --border-radius-20: #{rem(20)};
+    --border-radius-100: 100%;
+
+    --transition-duration: .2s;
+
+    --font-weight-normal: 400;
+    --font-weight-bold: 700;
+
+    --default-gap: #{rem(30)};
+
+    --container-width: #{rem(500)};
+    --container-padding-x: #{rem(10)};
+}

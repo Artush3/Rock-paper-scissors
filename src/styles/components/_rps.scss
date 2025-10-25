@@ -1,0 +1,65 @@
+@use "../helpers" as *;
+
+.rps {
+    @include flex(center, center);
+
+    height: 100dvh;
+
+    &__inner {
+        @include flex {
+            flex-direction: column;
+            row-gap: rem(40);
+        }
+
+        text-align: center;
+        background-color: var(--color-light);
+        box-shadow: var(--box-shadow);
+        border-radius: var(--border-radius-20);
+        padding: rem(30);
+        width: 100%;
+        max-width: rem(500);
+    }
+
+    &__counter {
+        margin-inline: auto;
+        position: relative;
+        border: var(--border);
+        border-radius: rem(8);
+        width: rem(200);
+        padding: rem(15) rem(20);
+        font-size: rem(40);
+        text-align: center;
+
+        &-player {
+            background: var(--color-orange);
+            color: var(--color-light);
+            font-size: rem(14);
+            padding: rem(4) rem(10);
+            border-radius: rem(4);
+            position: absolute;
+            top: 50%;
+            transform: translateY(-50%);
+
+            &:nth-child(1) {
+                left: -10%;
+            }
+
+            &:nth-child(2) {
+                right: -10%;
+            }
+        }
+    }
+
+    &__body {
+        @include flex {
+            flex-direction: column;
+            row-gap: var(--default-gap);
+        }
+    }
+
+    &__list {
+        @include flex(center, space-between) {
+            column-gap: rem(10);
+        }; 
+    }
+}
